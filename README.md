@@ -43,6 +43,8 @@ Feel free to connect with me for opportunities, collaborations, or just to talk 
 
 Run `npm install` and then run `npm start` which will open up a preview of the template in your default browser, watch for changes to core template files, and live reload the browser when changes are saved. You can view the `package.json` file to see which scripts are included.
 
+for change the html content update the file `index.pug`
+
 ### npm Scripts
 
 - `npm run build` builds the project - this builds assets, HTML, JS, and CSS into `docs`
@@ -57,6 +59,8 @@ Run `npm install` and then run `npm start` which will open up a preview of the t
 You must have npm installed in order to use this build environment.
 
 ## Usage to create LaTeX Resume
+### xelatex scripts
+- `xelatex cv.tex` builds the csv into PDF and save it into `awesome_cv_latex\src`
 
 ## Credits
 
