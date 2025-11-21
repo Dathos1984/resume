@@ -43,7 +43,7 @@ Feel free to connect with me for opportunities, collaborations, or just to talk 
 
 Run `npm install` and then run `npm start` which will open up a preview of the template in your default browser, watch for changes to core template files, and live reload the browser when changes are saved. You can view the `package.json` file to see which scripts are included.
 
-for change the html content update the file `index.pug`
+for change the html content update the file `src\pug\index.pug`
 
 ### npm Scripts
 
