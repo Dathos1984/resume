@@ -18,6 +18,7 @@ node_modules
 ## Vim & Emacs temp files:
 .*sw[op]
 *~
+.vscode/
 
 ### Mac OS X ###
 ## Mac OS X metadata files:
