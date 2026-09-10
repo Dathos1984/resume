@@ -1,7 +1,7 @@
 [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/StartBootstrap/startbootstrap-resume/master/LICENSE)
 [![npm version](https://img.shields.io/npm/v/startbootstrap-resume.svg)](https://www.npmjs.com/package/startbootstrap-resume)
 
-# 💼 David Gilberto Rodríguez Acosta – Business Intelligence & Data Specialist
+# 💼 David Gilberto Rodríguez Acosta – Business Intelligence & Data Engineer
 
 Welcome to my interactive CV! This page showcases my experience, skills, and passion for transforming data into strategic insights that drive business value.
 
