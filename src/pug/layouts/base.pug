@@ -1,0 +1,86 @@
+doctype html
+html(lang='en')
+    head
+        meta(charset='utf-8')
+        meta(name='viewport', content='width=device-width, initial-scale=1, shrink-to-fit=no')
+        meta(name='description', content='')
+        meta(name='author', content='')
+        block title
+            title Resume - Data & BI Engineer
+        //- Aquí van tus links de FontAwesome, Google Fonts y css/styles.css
+        link(rel='icon', type='image/x-icon', href='assets/img/favicon.ico')
+
+        // Font Awesome icons (free version)
+        script(src='https://use.fontawesome.com/releases/v6.7.2/js/all.js', crossorigin='anonymous')
+
+        // Google fonts
+        link(href='https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700', rel='stylesheet', type='text/css')
+        link(href='https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i', rel='stylesheet', type='text/css')
+
+        // Core theme CSS (includes Bootstrap)
+        link(href='css/styles.css', rel='stylesheet')
+
+    body#page-top
+        //- Barra lateral compartida (se actualiza una sola vez para las 3 versiones)
+        nav#sideNav.navbar.navbar-expand-lg.navbar-dark.bg-primary.fixed-top
+            a.navbar-brand.js-scroll-trigger(href='#page-top')
+                span.d-block.d-lg-none David Gilberto Rodriguez Acosta
+                span.d-none.d-lg-block
+                    img.img-fluid.img-profile.rounded-circle.mx-auto.mb-2(src='assets/img/profile.jpg', alt='...')
+            button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarResponsive')
+                span.navbar-toggler-icon
+            #navbarResponsive.collapse.navbar-collapse
+                ul.navbar-nav
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#about') About
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#experience') Experience
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#education') Education
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#skills') Skills
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#interests') Interests
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#awards') Awards
+                    //- Bloque dinámico para el botón de descarga del PDF específico
+                    block pdf_button
+
+        //- Contenido principal que cambiará en cada versión
+        .container-fluid.p-0
+            block content
+    hr.m-0
+    // Education
+    section#education.resume-section
+        .resume-section-content
+            h2.mb-5 Education
+
+            .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                .flex-grow-1
+                    h3.mb-0 Jorge Tadeo Lozano University, Bogotá, Colombia.
+                    .subheading.mb-3 Database Specialist
+                    div Database Specialist with academic background in computer science and data management, focused on database design, SQL, and data modeling.
+                .flex-shrink-0
+                    span.text-primary January 2011 - December 2012
+
+            .d-flex.flex-column.flex-md-row.justify-content-between
+                .flex-grow-1
+                    h3.mb-0 Universidad Distrital Francisco José de Caldas, Bogotá, Colombia.
+                    .subheading.mb-3 Bachelor of Science in Systems Engineering
+                    div Bachelor of Science in Systems Engineering with a focus on software development, databases, and systems analysis.
+                .flex-shrink-0
+                    span.text-primary June 2001 - June 2009
+    
+        //- Scripts compartidos (Bootstrap JS y js/scripts.js)
+        script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js')
+        script(src='js/scripts.js')
+    hr.m-0
+    // Interests
+    section#interests.resume-section
+        .resume-section-content
+            h2.mb-5 Interests
+            p
+                | When I'm not focused on my professional life, I enjoy a range of hobbies that keep me balanced. I am an avid gamer and enjoy staying active with outdoor sports.
+            p.mb-0
+                | I also have a passion for traveling to experience new places and reading to broaden my perspectives. Most importantly, I cherish spending quality time with my daughter and my family.
+    

@@ -21,7 +21,7 @@ I'm a Business Intelligence professional with over 12 years of experience in dat
 - Methodologies: Agile / Scrum, ITIL, COBIT
 
 🌐 **Visit the Live CV**  
-👉 [View CV Website](https://dathos1984.github.io/data-bi-cv/)
+👉 [View CV Website](https://dathos1984.github.io/resume/)
 
 ---
 
