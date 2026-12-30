@@ -11019,25 +11019,26 @@ section.resume-section .resume-section-content {
   padding: 10px;
   text-align: center;
   font-size: 0.85rem;
-  /* Defines the appear/disappear animation */
-  transition: transform 0.4s ease, opacity 0.4s ease, height 0s 0.4s, margin 0s 0.4s;
+  /* Appear animation: replays when the item is shown again after filtering */
+  animation: grid-item-in 0.35s ease;
 }
 
-/* 3. The class that hides items without making the page "jump" */
-.grid-item.hide {
-  transform: scale(0);
-  opacity: 0;
-  pointer-events: none;
-}
-
-@media (max-width: 767px) {
-  .grid-item.hide {
-    height: 0;
-    padding: 0;
-    margin: 0;
-    transition: transform 0.4s ease, opacity 0.4s ease, height 0s 0.4s, margin 0s 0.4s;
+@keyframes grid-item-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
   }
 }
+/* 3. Hidden items are removed from the grid flow so the visible ones
+   re-pack to the top-left anchor without leaving empty cells */
+.grid-item.hide {
+  display: none;
+}
+
 /* 4. Visual styles (remain the same) */
 .grid-item i {
   color: #495057;
