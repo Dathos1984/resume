@@ -51,6 +51,96 @@ window.addEventListener('DOMContentLoaded', event => {
             });
         });
     }
- 
+
+    // GitHub Projects: load public repos live from the GitHub API so the
+    // section always reflects the latest created/updated repositories
+    const projectsContainer = document.querySelector('#github-projects');
+    if (projectsContainer) {
+        const GITHUB_USER = 'Dathos1984';
+        const GITHUB_API_URL = 'https://api.github.com/users/' + GITHUB_USER + '/repos?sort=pushed&per_page=12';
+
+        fetch(GITHUB_API_URL)
+            .then(response => {
+                if (!response.ok) { throw new Error('GitHub API responded with status ' + response.status); }
+                return response.json();
+            })
+            .then(repos => {
+                // Keep only public, non-fork repositories
+                const ownRepos = repos.filter(repo => !repo.fork);
+
+                if (ownRepos.length === 0) {
+                    projectsContainer.innerHTML = '<div class="col-12 text-center"><p class="mb-0">No public repositories found.</p></div>';
+                    return;
+                }
+
+                projectsContainer.innerHTML = ownRepos.map(repo => {
+                    const description = repo.description
+                        ? escapeHtml(repo.description)
+                        : 'No description provided.';
+                    const language = repo.language
+                        ? '<span class="repo-language"><span class="repo-language-dot" style="background-color:' + languageColor(repo.language) + '"></span>' + escapeHtml(repo.language) + '</span>'
+                        : '';
+                    const updated = repo.pushed_at
+                        ? new Date(repo.pushed_at).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })
+                        : '';
+                    return '' +
+                        '<div class="col-md-6 mb-3">' +
+                            '<div class="repo-card h-100">' +
+                                '<div class="repo-card-header">' +
+                                    '<i class="fab fa-github repo-icon"></i>' +
+                                    '<a class="repo-name" href="' + repo.html_url + '" target="_blank" rel="noopener">' + escapeHtml(repo.name) + '</a>' +
+                                '</div>' +
+                                '<p class="repo-description mb-2">' + description + '</p>' +
+                                '<div class="repo-meta">' +
+                                    language +
+                                    '<span class="repo-stat"><i class="fas fa-star"></i> ' + repo.stargazers_count + '</span>' +
+                                    '<span class="repo-stat"><i class="fas fa-code-branch"></i> ' + repo.forks_count + '</span>' +
+                                    '<span class="repo-updated">Updated ' + updated + '</span>' +
+                                '</div>' +
+                            '</div>' +
+                        '</div>';
+                }).join('');
+            })
+            .catch(() => {
+                projectsContainer.innerHTML = '<div class="col-12 text-center"><p class="mb-0">Unable to load repositories right now. Visit ' +
+                    '<a href="https://github.com/Dathos1984?tab=repositories" target="_blank" rel="noopener">github.com/Dathos1984</a> directly.</p></div>';
+            });
+    }
+
+    // Minimal HTML escaping for repo fields rendered into the page
+    function escapeHtml(text) {
+        return String(text)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+
+    // Small color map for common languages (falls back to a neutral gray)
+    function languageColor(language) {
+        const colors = {
+            'JavaScript': '#f1e05a',
+            'TypeScript': '#3178c6',
+            'Python': '#3572A5',
+            'SQL': '#e38c00',
+            'PLpgSQL': '#336790',
+            'TSQL': '#e38c00',
+            'HTML': '#e34c26',
+            'CSS': '#563d7c',
+            'SCSS': '#c6538c',
+            'Pug': '#a86454',
+            'Shell': '#89e051',
+            'PowerShell': '#012456',
+            'Java': '#b07219',
+            'C#': '#178600',
+            'Go': '#00ADD8',
+            'Rust': '#dea584',
+            'Dockerfile': '#384d54',
+            'TeX': '#3D6117',
+            'Jupyter Notebook': '#DA5B0B'
+        };
+        return colors[language] || '#8b949e';
+    }
+
 });
 
