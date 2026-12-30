@@ -19,7 +19,7 @@ node_modules
 .*sw[op]
 *~
 .vscode/
-
+.coda/
 ### Mac OS X ###
 ## Mac OS X metadata files:
 *.DS_Store

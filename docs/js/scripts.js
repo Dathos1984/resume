@@ -9,6 +9,13 @@
 
 window.addEventListener('DOMContentLoaded', event => {
 
+    // Admin controls (profile switcher + PDF download) are only visible
+    // when the page URL contains ?preview=1
+    const isAdminPreview = new URLSearchParams(window.location.search).has('preview');
+    document.querySelectorAll('.admin-only').forEach(el => {
+        el.style.display = isAdminPreview ? '' : 'none';
+    });
+
     // Activate Bootstrap scrollspy on the main nav element
     const sideNav = document.body.querySelector('#sideNav');
     if (sideNav) {

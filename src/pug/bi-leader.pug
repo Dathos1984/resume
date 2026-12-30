@@ -1,0 +1,280 @@
+extends layouts/base.pug
+
+block title
+    title Resume - Front-End BI Specialist & BI Team Lead
+
+block pdf_button
+    li.nav-item.mt-3.admin-only
+        a.btn.btn-outline-light.btn-sm(href='assets/cv/cv_bi_leader.pdf' title='Download my CV', download) Download PDF
+
+block profile_links
+    a.btn.btn-outline-light.btn-sm.mb-1(href='index.html' title='Switch to Data & BI Engineer version') Data & BI Engineer
+    a.btn.btn-outline-light.btn-sm.mb-1(href='bi-leader.html' title='Current version') BI Leader
+    a.btn.btn-outline-light.btn-sm.mb-1(href='data-engineer.html' title='Switch to Data Engineer version') Data Engineer
+
+block content
+    // About
+    section#about.resume-section
+        .resume-section-content
+            h1.mb-0
+                | David Gilberto
+                span.text-primary Rodriguez Acosta
+            .subheading.mb-5
+                | Colombia · Meta - Villavicencio · (+57) 315 912 56 34 ·
+                a(href='mailto:uddavidro@gmail.com') uddavidro@gmail.com
+            p.lead.mb-5
+                | #[strong Front-End BI Specialist & BI Team Lead] with over 12 years of experience designing and delivering #[strong executive dashboards and data visualization experiences] in Power BI, Tableau, and Cognos, while #[strong leading BI teams] to turn complex data into clear, actionable insights. Expert in the presentation layer of analytics: #[strong data storytelling, KPI design, and self-service analytics] that empower business users and drive adoption. Combines strong UI/UX judgment for reports with people leadership --- mentoring analysts, managing scope, timelines, and stakeholder expectations --- to consistently ship BI products that executives actually use.
+            .social-icons
+                a.social-icon(href='https://www.linkedin.com/in/dgra/')
+                    i.fab.fa-linkedin-in
+                a.social-icon(href='https://github.com/Dathos1984')
+                    i.fab.fa-github
+                a.social-icon(href='assets/cv/cv_bi_leader.pdf' title='Download my CV' target='_blank')
+                    i.fas.fa-file-pdf
+
+    hr.m-0
+
+    // Experience
+    section#experience.resume-section
+        .resume-section-content
+            h2.mb-5 Experience
+
+            .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                .flex-grow-1
+                    h3.mb-0 Senior Level 2 - Front-End BI Specialist & BI Team Lead
+                    .subheading.mb-3
+                        img.w-3.h-3.rounded-full.mr-2(src='assets/img/Globant_logo.png', alt='Globant')
+                        | Globant
+                    ul.fa-ul.mb-0
+                        p Front-end focused BI professional leading BI teams to deliver executive-grade dashboards and visualization products. Expert in the presentation layer of analytics, from KPI definition to data storytelling.
+                        ul.fa-ul.mb-0
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Lead a BI team responsible for the full delivery of front-end analytics products: dashboard design, report development, and executive reporting, mentoring analysts and standardizing visualization best practices across projects.
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Designed and built interactive dashboards and executive reports in Power BI, Tableau, and Cube.js, enabling senior management to monitor KPIs in real-time and driving self-service analytics adoption across business units.
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Applied data storytelling and UI/UX principles to report design: clear KPI hierarchies, intuitive layouts, and drill-down experiences that turn complex datasets into decisions for non-technical stakeholders.
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Defined KPI frameworks and semantic models (DAX, Power BI data models) with business stakeholders, ensuring a single source of truth for corporate analysis.
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Managed project scope, timelines, and costs for BI deliveries, coordinating with cross-functional teams and C-level stakeholders to meet business objectives.
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Partnered with data engineering to guarantee the data pipelines feeding dashboards (dbt, Airflow, AWS stack) met quality, performance, and freshness expectations.
+                .flex-shrink-0
+                    span.text-primary April 2017 - Present
+
+            .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                .flex-grow-1
+                    h3.mb-0 Senior Data BI Engineer
+                    .subheading.mb-3.items-center.justify-center
+                        img.w-3.h-3.rounded-full.mr-2(src='assets/img/EY_logo.png', alt='Ernst & Young')
+                        | EY (Ernst & Young)
+                    ul.fa-ul.mb-0
+                        p BI Developer focused on the presentation layer: building the reports, dashboards, and analytical experiences business users relied on daily.
+                        ul.fa-ul.mb-0
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Developed and deployed interactive dashboards and executive reports in Power BI, SSRS, and Tableau, enabling senior management to monitor KPIs in real-time.
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Built OLAP and ROLAP analytical models with the Microsoft analytical suite (SSAS, SSRS, Power BI), powering consistent, reusable reporting layers for multiple business areas.
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Designed report layouts and navigation experiences (drill-through, bookmarks, conditional formatting) that improved report usability and end-user adoption.
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Collaborated with ETL developers to shape data models optimized for visualization performance (star schemas, aggregations, calculated measures).
+                            li
+                                span.fa-li
+                                    i.fas.fa-check
+                                | Supported audit and compliance reporting, delivering traceable, well-documented reports aligned with the EY Global Audit Methodology (GAM).
+                .flex-shrink-0
+                    span.text-primary July 2014 - April 2017
+
+            .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                .flex-grow-1
+                    h3.mb-0 Junior to Semi Senior BI Consultant
+                    .subheading.mb-3 Summary:
+                        p
+                            img.w-3.h-3.rounded-full.mr-2(src='assets/img/Intergrupo_logo.png', alt='Intergrupo')
+                            | Intergrupo
+                        p
+                            img.w-3.h-3.rounded-full.mr-2(src='assets/img/Palmtree_logo.png', alt='Palmtree')
+                            | Palmtree
+                        p
+                            img.w-3.h-3.rounded-full.mr-2(src='assets/img/Procalidad_logo.png', alt='Procalidad')
+                            | Procalidad
+                    p As a BI Consultant, I advanced from Junior to Semi-Senior level delivering the reporting and visualization layer of BI solutions, from data modeling for reports to polished, business-ready dashboards.
+                    ul.fa-ul.mb-0
+                        li
+                            span.fa-li
+                                i.fas.fa-check
+                            | Cognos (8.4–10): Developed and delivered impactful reports, dashboards, and analytical solutions using the full suite of Cognos tools, including Framework Manager (for data modeling and package creation), Query Studio, Analysis Studio, and ReportNet.
+                        li
+                            span.fa-li
+                                i.fas.fa-check
+                            | Tableau: Created interactive and visually compelling dashboards, enabling end-users to explore data and derive insights independently.
+                        li
+                            span.fa-li
+                                i.fas.fa-check
+                            | Power BI: Developed and maintained Power BI reports and dashboards, leveraging advanced visualization capabilities to present complex data in an accessible format for business stakeholders.
+                        li
+                            span.fa-li
+                                i.fas.fa-check
+                            | Report data modeling: Built Framework Manager models and semantic layers that guaranteed consistent metrics and dimensions across all corporate reports.
+                        li
+                            span.fa-li
+                                i.fas.fa-check
+                            | SQL & data preparation: Wrote optimized SQL and prepared clean, analysis-ready datasets feeding reports across Oracle, SQL Server, MySQL, and Sybase.
+                        li
+                            span.fa-li
+                                i.fas.fa-check
+                            | Data integration: Integrated data from external sources (Excel, flat files, proprietary systems) into the data warehouse to extend reporting coverage.
+
+                .flex-shrink-0
+                    span.text-primary January 2009 - July 2014
+
+    // Skills
+    section#skills.resume-section
+        .resume-section-content
+            h2.mb-5 Skills
+            p.subheading.mb-3 Select a category to filter technologies.
+            // 1. FILTER BUTTONS (Using CSS selectors for data-filter)
+            #filters.d-flex.flex-wrap.justify-content-center.mb-3
+                button.btn.btn-primary.m-1.active(data-filter="*") All
+                button.btn.btn-outline-primary.m-1(data-filter=".bi-visualization") BI & Visualization
+                button.btn.btn-outline-primary.m-1(data-filter=".storytelling") Data Storytelling & UX
+                button.btn.btn-outline-primary.m-1(data-filter=".leadership") Leadership & Delivery
+                button.btn.btn-outline-primary.m-1(data-filter=".databases") Data Platform
+                button.btn.btn-outline-primary.m-1(data-filter=".languages") Programming
+            // 2. SKILLS ICON CONTAINER (with .grid class for Isotope)
+            #skills-grid.grid
+
+                // -- BI & Visualization --
+                .grid-item.bi-visualization.text-center
+                    i.fas.fa-chart-bar.fa-2x
+                    p.mt-1 Power BI
+                .grid-item.bi-visualization.text-center
+                    i.fas.fa-chart-pie.fa-2x
+                    p.mt-1 Tableau
+                .grid-item.bi-visualization.text-center
+                    i.fas.fa-cube.fa-2x
+                    p.mt-1 Cube.js
+                .grid-item.bi-visualization.text-center
+                    i.fas.fa-chart-simple.fa-2x
+                    p.mt-1 Cognos
+                .grid-item.bi-visualization.text-center
+                    i.fas.fa-chart-column.fa-2x
+                    p.mt-1 SSRS
+
+                // -- Data Storytelling & UX --
+                .grid-item.storytelling.text-center
+                    i.fas.fa-lightbulb.fa-2x
+                    p.mt-1 KPI Design
+                .grid-item.storytelling.text-center
+                    i.fas.fa-pen-ruler.fa-2x
+                    p.mt-1 Dashboard UX/UI
+                .grid-item.storytelling.text-center
+                    i.fas.fa-users.fa-2x
+                    p.mt-1 Self-Service Analytics
+                .grid-item.storytelling.text-center
+                    i.fas.fa-bullseye.fa-2x
+                    p.mt-1 Executive Reporting
+
+                // -- Leadership & Delivery --
+                .grid-item.leadership.text-center
+                    i.fas.fa-people-group.fa-2x
+                    p.mt-1 BI Team Leadership
+                .grid-item.leadership.text-center
+                    i.fas.fa-chalkboard-user.fa-2x
+                    p.mt-1 Mentoring
+                .grid-item.leadership.text-center
+                    i.fas.fa-diagram-project.fa-2x
+                    p.mt-1 Scope / Timeline / Cost
+                .grid-item.leadership.text-center
+                    i.fas.fa-handshake.fa-2x
+                    p.mt-1 Stakeholder Management
+
+                // -- Data Platform (supporting) --
+                .grid-item.databases.text-center
+                    i.fas.fa-cogs.fa-2x
+                    p.mt-1 dbt
+                .grid-item.databases.text-center
+                    i.fas.fa-project-diagram.fa-2x
+                    p.mt-1 Airflow
+                .grid-item.databases.text-center
+                    i.fas.fa-cogs.fa-2x
+                    p.mt-1 DataStage
+                .grid-item.databases.text-center
+                    i.fas.fa-project-diagram.fa-2x
+                    p.mt-1 SSIS
+                .grid-item.databases.text-center
+                    i.fab.fa-aws.fa-2x
+                    p.mt-1 Redshift
+                .grid-item.databases.text-center
+                    i.fas.fa-server.fa-2x
+                    p.mt-1 PostgreSQL
+                .grid-item.databases.text-center
+                    i.fas.fa-table.fa-2x
+                    p.mt-1 Oracle
+                .grid-item.databases.text-center
+                    i.fas.fa-database.fa-2x
+                    p.mt-1 SQL Server
+
+                // -- Languages --
+                .grid-item.languages.text-center
+                    i.fas.fa-database.fa-2x
+                    p.mt-1 SQL
+                .grid-item.languages.text-center
+                    i.fab.fa-python.fa-2x
+                    p.mt-1 Python
+                .grid-item.languages.text-center
+                    i.fas.fa-calculator.fa-2x
+                    p.mt-1 DAX
+
+            .subheading.mb-3 Workflow
+            ul.fa-ul.mb-0
+                li
+                    span.fa-li
+                        i.fas.fa-check
+                    | KPI Definition with Business Stakeholders
+                li
+                    span.fa-li
+                        i.fas.fa-check
+                    | Dashboard UX/UI Design
+                li
+                    span.fa-li
+                        i.fas.fa-check
+                    | Report Development & Data Storytelling
+                li
+                    span.fa-li
+                        i.fas.fa-check
+                    | Self-Service Analytics Enablement
+                li
+                    span.fa-li
+                        i.fas.fa-check
+                    | Team Mentoring & Best Practices
+                li
+                    span.fa-li
+                        i.fas.fa-check
+                    | Delivery Management (Scope, Timeline, Cost)
+                li
+                    span.fa-li
+                        i.fas.fa-check
+                    | Stakeholder Feedback & Iteration

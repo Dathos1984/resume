@@ -1,22 +1,13 @@
-.PHONY: examples
+.PHONY: variants all clean
 
 CC = xelatex
-BASE_DIR = src
-RESUME_DIR = src/resume
-CV_DIR = src/cv
-RESUME_SRCS = $(shell find $(RESUME_DIR) -name '*.tex')
-CV_SRCS = $(shell find $(CV_DIR) -name '*.tex')
+VARIANTS_DIR = src/variants
+VARIANTS = bi-leader data-bi-engineer data-engineer
 
-examples: $(foreach x, coverletter cv resume, $x.pdf)
+variants: $(foreach v, $(VARIANTS), $v.pdf)
 
-resume.pdf: $(BASE_DIR)/resume.tex $(RESUME_SRCS)
-	$(CC) -output-directory=$(BASE_DIR) $<
-
-cv.pdf: $(BASE_DIR)/cv.tex $(CV_SRCS)
-	$(CC) -output-directory=$(BASE_DIR) $<
-
-coverletter.pdf: $(BASE_DIR)/coverletter.tex
-	$(CC) -output-directory=$(BASE_DIR) $<
+%.pdf:
+	cd $(VARIANTS_DIR)/$* && $(CC) -interaction=nonstopmode -halt-on-error cv.tex
 
 clean:
-	rm -rf $(BASE_DIR)/*.pdf
+	rm -f $(foreach v, $(VARIANTS), $(VARIANTS_DIR)/$v/cv.pdf)

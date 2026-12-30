@@ -25,6 +25,37 @@ I'm a Business Intelligence professional with over 12 years of experience in dat
 
 ---
 
+## 🎯 CV Versions (share one link per application)
+
+The site has three independent CV versions, one page per profile. Share the link that matches each application:
+
+| Version | Page | PDF |
+|---|---|---|
+| Data & BI Engineer | `index.html` | `assets/cv/cv_data_bi_engineer.pdf` |
+| BI Leader | `bi-leader.html` | `assets/cv/cv_bi_leader.pdf` |
+| Senior Data Engineer | `data-engineer.html` | `assets/cv/cv_data_engineer.pdf` |
+
+Each page has its own About, Experience, and Skills sections tailored to the profile, plus a PDF icon in the About section linking to that version's CV.
+
+### 🔒 Admin controls (hidden by default)
+
+The sidebar contains two admin-only controls that are **hidden for regular visitors**:
+
+- **Profile switcher** — buttons to jump between the three CV versions
+- **Download PDF** — direct download of that version's PDF
+
+They only appear when the URL includes the `?preview=1` parameter:
+
+```
+index.html?preview=1
+bi-leader.html?preview=1
+data-engineer.html?preview=1
+```
+
+This is implemented in `src/js/scripts.js`: any element with the class `admin-only` is hidden unless `?preview=1` is present in the URL. It is a visual toggle (not real security) — appropriate for a static GitHub Pages site.
+
+---
+
 Feel free to connect with me for opportunities, collaborations, or just to talk data!  
 📫 **Email:** uddavidro@gmail.com  
 📍 **Location:** Colombia  
@@ -60,7 +91,9 @@ You must have npm installed in order to use this build environment.
 
 ## Usage to create LaTeX Resume
 ### xelatex scripts
-- `xelatex cv.tex` builds the csv into PDF and save it into `awesome_cv_latex\src`
+- Each CV variant lives in its own folder under `awesome_cv_latex\src\variants\` (`bi-leader`, `data-bi-engineer`, `data-engineer`)
+- `cd awesome_cv_latex\src\variants\<variant> && xelatex cv.tex` builds that variant's PDF into its own folder
+- `make variants` (from `awesome_cv_latex`) builds all variant PDFs
 
 ## Credits
 

@@ -6,8 +6,7 @@ html(lang='en')
         meta(name='description', content='')
         meta(name='author', content='')
         block title
-            title Resume - Data & BI Engineer
-        //- Aquí van tus links de FontAwesome, Google Fonts y css/styles.css
+            title Resume - David Gilberto Rodriguez Acosta
         link(rel='icon', type='image/x-icon', href='assets/img/favicon.ico')
 
         // Font Awesome icons (free version)
@@ -21,13 +20,13 @@ html(lang='en')
         link(href='css/styles.css', rel='stylesheet')
 
     body#page-top
-        //- Barra lateral compartida (se actualiza una sola vez para las 3 versiones)
+        // Navigation
         nav#sideNav.navbar.navbar-expand-lg.navbar-dark.bg-primary.fixed-top
             a.navbar-brand.js-scroll-trigger(href='#page-top')
                 span.d-block.d-lg-none David Gilberto Rodriguez Acosta
                 span.d-none.d-lg-block
                     img.img-fluid.img-profile.rounded-circle.mx-auto.mb-2(src='assets/img/profile.jpg', alt='...')
-            button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarResponsive')
+            button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarResponsive', aria-controls='navbarResponsive', aria-expanded='false', aria-label='Toggle navigation')
                 span.navbar-toggler-icon
             #navbarResponsive.collapse.navbar-collapse
                 ul.navbar-nav
@@ -36,51 +35,164 @@ html(lang='en')
                     li.nav-item
                         a.nav-link.js-scroll-trigger(href='#experience') Experience
                     li.nav-item
-                        a.nav-link.js-scroll-trigger(href='#education') Education
-                    li.nav-item
                         a.nav-link.js-scroll-trigger(href='#skills') Skills
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#education') Education
                     li.nav-item
                         a.nav-link.js-scroll-trigger(href='#interests') Interests
                     li.nav-item
                         a.nav-link.js-scroll-trigger(href='#awards') Awards
-                    //- Bloque dinámico para el botón de descarga del PDF específico
+                    // Profile switcher: link to the other CV versions (hidden unless ?preview=1)
+                    li.nav-item.mt-3.admin-only
+                        .btn-group-vertical.w-100.px-2
+                            block profile_links
+                    // Block for the PDF download button of this version (hidden unless ?preview=1)
                     block pdf_button
 
-        //- Contenido principal que cambiará en cada versión
+        // Page Content
         .container-fluid.p-0
             block content
-    hr.m-0
-    // Education
-    section#education.resume-section
-        .resume-section-content
-            h2.mb-5 Education
 
-            .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
-                .flex-grow-1
-                    h3.mb-0 Jorge Tadeo Lozano University, Bogotá, Colombia.
-                    .subheading.mb-3 Database Specialist
-                    div Database Specialist with academic background in computer science and data management, focused on database design, SQL, and data modeling.
-                .flex-shrink-0
-                    span.text-primary January 2011 - December 2012
+            hr.m-0
 
-            .d-flex.flex-column.flex-md-row.justify-content-between
-                .flex-grow-1
-                    h3.mb-0 Universidad Distrital Francisco José de Caldas, Bogotá, Colombia.
-                    .subheading.mb-3 Bachelor of Science in Systems Engineering
-                    div Bachelor of Science in Systems Engineering with a focus on software development, databases, and systems analysis.
-                .flex-shrink-0
-                    span.text-primary June 2001 - June 2009
-    
-        //- Scripts compartidos (Bootstrap JS y js/scripts.js)
+            // Education (shared across all profiles)
+            section#education.resume-section
+                .resume-section-content
+                    h2.mb-5 Education
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                        .flex-grow-1
+                            h3.mb-0 Jorge Tadeo Lozano University, Bogotá, Colombia.
+                            .subheading.mb-3 Database Specialist
+                            div Database Specialist with academic background in computer science and data management, focused on database design, SQL, and data modeling.
+                        .flex-shrink-0
+                            span.text-primary January 2011 - December 2012
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between
+                        .flex-grow-1
+                            h3.mb-0 Universidad Distrital Francisco José de Caldas, Bogotá, Colombia.
+                            .subheading.mb-3 Bachelor of Science in Systems Engineering
+                            div Bachelor of Science in Systems Engineering with a focus on software development, databases, and systems analysis.
+                        .flex-shrink-0
+                            span.text-primary June 2001 - June 2009
+
+            hr.m-0
+
+            // Interests (shared across all profiles)
+            section#interests.resume-section
+                .resume-section-content
+                    h2.mb-5 Interests
+
+                    // Visual interest chips: icon + label
+                    .interest-icons.mb-4
+                        .interest-chip
+                            i.fas.fa-gamepad
+                            span Gaming
+                        .interest-chip
+                            i.fas.fa-person-hiking
+                            span Outdoor Sports
+                        .interest-chip
+                            i.fas.fa-plane-departure
+                            span Traveling
+                        .interest-chip
+                            i.fas.fa-book-open
+                            span Reading
+                        .interest-chip
+                            i.fas.fa-people-roof
+                            span Family Time
+                        .interest-chip
+                            i.fas.fa-robot
+                            span AI & Automation
+
+                    p
+                        | When I'm not focused on my professional life, I enjoy a range of hobbies that keep me balanced. I am an avid gamer — a hobby that sharpened my analytical thinking, pattern recognition, and competitive drive — and I enjoy staying active with outdoor sports, which keeps my mind clear and my energy high.
+                    p
+                        | My curiosity naturally extends into my career: I love exploring the latest trends in #[strong Generative AI and intelligent automation], experimenting with new tools and building small personal projects that keep me on the cutting edge of the data ecosystem. I also enjoy following thought leaders in analytics and data storytelling, always looking for fresh ways to communicate insights.
+                    p.mb-0
+                        | Beyond the screen, I have a passion for traveling to experience new places and cultures — each trip broadens my perspective and fuels my creativity — and for reading to keep learning every day. Most importantly, I cherish spending quality time with my daughter and my family, who inspire me to keep growing both personally and professionally.
+
+            hr.m-0
+
+            // Awards & Certifications (shared across all profiles)
+            section#awards.resume-section
+                .resume-section-content
+                    h2.mb-5 Awards & Certifications
+                    ul.fa-ul.mb-0
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Udemy - Snowflake SnowPro Core Certification Course & Exam
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Amazon Web Services (AWS) - Amazon Redshift - Best practices for Data Warehousing
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Amazon Web Services (AWS) - Building Data Lakes on AWS (Technical)
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Amazon Web Services (AWS) - Big Data and Analytics (Classroom)
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Udemy - Amazon Aurora PostgreSQL from A to Z
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Google Cloud - Data Engineering
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Google Cloud - Baseline: Data, ML, AI
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Google Cloud - GCP Essentials
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | IBM Certified - Cognos 8 - 10 BI Multidimensional Reports
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | IBM Certified - Cognos 8 - 10 BI Reports
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | IBM Certified - Cognos 8 - 10 Metadata Models
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | IBM Certified - Cognos 10 Solution Expert
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Oracle - 11g Administration Workshop I
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Oracle - 11g Program With PLSQL Release 2
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Oracle - 11g BI Create Analyses and Dashboards
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | Microsoft - Querying Microsoft SQL Server 2012
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | ITIL - Foundation Certificate in IT Service Management
+                        li
+                            span.fa-li
+                                i.fas.fa-trophy.text-warning
+                            | COBIT - Foundation Certificate in IT Governance and Management
+
+        // Bootstrap core JS
         script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js')
+
+        // Core theme JS
         script(src='js/scripts.js')
-    hr.m-0
-    // Interests
-    section#interests.resume-section
-        .resume-section-content
-            h2.mb-5 Interests
-            p
-                | When I'm not focused on my professional life, I enjoy a range of hobbies that keep me balanced. I am an avid gamer and enjoy staying active with outdoor sports.
-            p.mb-0
-                | I also have a passion for traveling to experience new places and reading to broaden my perspectives. Most importantly, I cherish spending quality time with my daughter and my family.
-    

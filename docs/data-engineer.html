@@ -16,25 +16,37 @@
         <link href="css/styles.css" rel="stylesheet" />
     </head>
     <body id="page-top">
+        <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
             <a class="navbar-brand js-scroll-trigger" href="#page-top">
                 <span class="d-block d-lg-none">David Gilberto Rodriguez Acosta</span>
                 <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.jpg" alt="..." /></span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"><span class="navbar-toggler-icon"></span></button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>
-                    <li class="nav-item mt-3"><a class="btn btn-outline-light btn-sm" href="assets/cv/cv2.pdf" title="Download my CV" download>Download PDF</a></li>
+                    <!-- Profile switcher: link to the other CV versions (hidden unless ?preview=1)-->
+                    <li class="nav-item mt-3 admin-only">
+                        <div class="btn-group-vertical w-100 px-2">
+                            <a class="btn btn-outline-light btn-sm mb-1" href="index.html" title="Switch to Data &amp; BI Engineer version">Data & BI Engineer</a>
+                            <a class="btn btn-outline-light btn-sm mb-1" href="bi-leader.html" title="Switch to BI Leader version">BI Leader</a>
+                            <a class="btn btn-outline-light btn-sm mb-1" href="data-engineer.html" title="Current version">Data Engineer</a>
+                        </div>
+                    </li>
+                    <!-- Block for the PDF download button of this version (hidden unless ?preview=1)-->
+                    <li class="nav-item mt-3 admin-only"><a class="btn btn-outline-light btn-sm" href="assets/cv/cv_data_engineer.pdf" title="Download my CV" download>Download PDF</a></li>
                 </ul>
             </div>
         </nav>
+        <!-- Page Content-->
         <div class="container-fluid p-0">
+            <!-- About-->
             <section class="resume-section" id="about">
                 <div class="resume-section-content">
                     <h1 class="mb-0">
@@ -45,11 +57,22 @@
                         Colombia · Meta - Villavicencio · (+57) 315 912 56 34 ·
                         <a href="mailto:uddavidro@gmail.com">uddavidro@gmail.com</a>
                     </div>
-                    <p class="lead mb-5">Aquí pones tu resumen enfocado 100% en Data Engineering...</p>
+                    <p class="lead mb-5">
+                        <strong>Senior Data Engineer</strong>
+                        with over 12 years of experience building and optimizing the
+                        <strong>end-to-end data ecosystem</strong>
+                        : robust ETL/ELT pipelines, data warehouse and
+                        <strong>modern Data Lakehouse architectures</strong>
+                        on AWS (S3, Redshift) and GCP. Expert in
+                        <strong>dbt, Airflow, DataStage, and SQL</strong>
+                        at scale, with a strong database foundation (PostgreSQL, Redshift, Oracle, DB2) and proven data quality and integrity practices. Bridges data engineering with analytics and
+                        <strong>leverages Generative AI and Intelligent Agents</strong>
+                        to automate data workflows, consistently delivering reliable, scalable data platforms that power business-critical analytics.
+                    </p>
                     <div class="social-icons">
                         <a class="social-icon" href="https://www.linkedin.com/in/dgra/"><i class="fab fa-linkedin-in"></i></a>
                         <a class="social-icon" href="https://github.com/Dathos1984"><i class="fab fa-github"></i></a>
-                        <a class="social-icon" href="assets/cv/cv.pdf" title="Download my CV" target="_blank"><i class="fas fa-file-pdf"></i></a>
+                        <a class="social-icon" href="assets/cv/cv_data_engineer.pdf" title="Download my CV" target="_blank"><i class="fas fa-file-pdf"></i></a>
                     </div>
                 </div>
             </section>
@@ -60,38 +83,37 @@
                     <h2 class="mb-5">Experience</h2>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">
-                            <h3 class="mb-0">Senior Level 2 - Data & Analytics Engineer</h3>
+                            <h3 class="mb-0">Senior Level 2 - Data Engineer</h3>
                             <div class="subheading mb-3">
                                 <img class="w-3 h-3 rounded-full mr-2" src="assets/img/Globant_logo.png" alt="Globant" />
                                 Globant
                             </div>
                             <ul class="fa-ul mb-0">
-                                <!-- This is the main description text-->
-                                <p>Results-oriented data professional with a track record of leading BI and Data engineering projects from conception to implementation. Expert in building and optimizing the data ecosystem to maximize business value.</p>
+                                <p>Data engineering professional with a track record of designing and operating the data platforms behind BI and Data Science products, from raw ingestion to analytics-ready models.</p>
                                 <ul class="fa-ul mb-0">
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Led the design and architecture of Business Intelligence solutions, creating scalable data models and information pipelines that serve as the single source of truth for corporate analysis.
+                                        Designed and optimized complex ETL/ELT pipelines using DataStage, dbt, Airflow, and SSIS, ensuring data quality and integrity across multiple heterogeneous sources.
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Developed and deployed interactive dashboards and executive reports in Power BI, Tableau, etc., enabling senior management to monitor KPIs in real-time.
+                                        Built and automated scalable data transformation workflows using dbt and Airflow on the AWS cloud stack (S3, Redshift), enabling analytical solutions for key business challenges like customer prediction and academic forecasting.
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Successfully designed, developed, and optimized complex ETL pipelines using DataStage, dbt, Airflow, and other ETL tools, ensuring data quality and integrity across multiple data sources.
+                                        Designed and architected Business Intelligence data layers: scalable data models and information pipelines serving as the single source of truth for corporate analysis.
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Manage, maintain, and optimize databases oriented to data warehouses. (Redshift,DashDB,db2,PostgreSQL)
+                                        Managed, maintained, and optimized data-warehouse-oriented databases (Redshift, DashDB, DB2, PostgreSQL), tuning queries and storage for performance and cost.
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Built and automated scalable data transformation workflows using dbt, airflow on the AWS cloud stack (S3, Redshift), enabling the development of analytical solutions for key business challenges like customer prediction and academic forecasting.
+                                        Implemented Data Lakehouse patterns on cloud platforms, integrating batch ingestion and transformation workflows for analytics and machine learning consumption.
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Project team management: identifying scope, times and costs in order to meet the objectives of the projects to be executed.
+                                        Applied Generative AI and intelligent agents to automate data workflow tasks, documentation, and pipeline monitoring.
                                     </li>
                                 </ul>
                             </ul>
@@ -100,39 +122,33 @@
                     </div>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">
-                            <h3 class="mb-0">Senior Data BI Engineer</h3>
+                            <h3 class="mb-0">Semi Senior - BI Developer</h3>
                             <div class="subheading mb-3 items-center justify-center">
                                 <img class="w-3 h-3 rounded-full mr-2" src="assets/img/EY_logo.png" alt="Ernst &amp; Young" />
                                 EY (Ernst & Young)
                             </div>
                             <ul class="fa-ul mb-0">
-                                <!-- This is the main description text-->
-                                <p>Proactive BI Developer who initiates and completes impactful BI projects. Strategically designs and improves data infrastructures to elevate business performance and value.</p>
-                                <p>Implemented and managed comprehensive auditing systems to ensure data integrity, security, and regulatory compliance. Proven ability to establish accountability and enhance operational transparency through meticulous event logging and analysis.</p>
+                                <p>BI Developer focused on the data platform layer: ETL development, data warehousing, and the data models powering enterprise reporting.</p>
                                 <ul class="fa-ul mb-0">
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Led the design and architecture of Business Intelligence solutions, creating scalable data models and information pipelines that serve as the single source of truth for corporate analysis.
+                                        Designed, developed, and optimized ETL pipelines using DataStage, SSIS, and other ETL tools, ensuring data quality and integrity across multiple data sources.
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Developed and deployed interactive dashboards and executive reports in Power BI, Tableau, etc.., enabling senior management to monitor KPIs in real-time.
+                                        Developed OLAP and ROLAP cubes with the Microsoft analytical suite (SSAS, SSRS, Power BI), building the multidimensional layers consumed by corporate reports.
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Development of OLAP cubes (On-Line Analytical Processing) and ROLAP (Relational On-Line Analytical Processing) Using Microsoft Analytical Suite: SSAS, SSRS and Power BI
+                                        Managed and optimized data-warehouse databases (Redshift, DashDB, DB2, PostgreSQL), implementing auditing systems to guarantee data integrity, security, and regulatory compliance.
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Successfully designed, developed, and optimized complex ETL pipelines using DataStage, SSIS, and other ETL tools, ensuring data quality and integrity across multiple data sources.}
+                                        Collaborated with report developers to shape star-schema data models optimized for visualization performance (aggregations, calculated measures).
                                     </li>
                                     <li>
                                         <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Manage, maintain, and optimize databases oriented to data warehouses. (Redshift,DashDB,db2,Redshift,PostgreSQL)
-                                    </li>
-                                    <li>
-                                        <span class="fa-li"><i class="fas fa-check"></i></span>
-                                        Audits of information systems and processes related to IT, applying the methodology EY US Topic-based GAM (Global Audit Methodology)
+                                        Performed audits of information systems and IT processes applying the EY US Topic-based GAM (Global Audit Methodology).
                                     </li>
                                 </ul>
                             </ul>
@@ -157,28 +173,27 @@
                                     Procalidad
                                 </p>
                             </div>
-                            <p>As a BI Developer, I advanced from Junior to Semi-Senior level, driving data-driven decision-making through the full lifecycle of business intelligence solutions. My responsibilities encompassed robust data extraction, transformation, and loading (ETL) processes, proficient data warehousing, and comprehensive reporting.</p>
-                            <p>Through this period, I gained hands-on experience in the entire data ecosystem, from raw data ingestion to delivering polished, business-ready reports, consistently improving data accessibility and reliability for stakeholders.</p>
+                            <p>As a BI Consultant, I worked across Procalidad, Intergrupo, and Palmtree, advancing from Junior to Semi-Senior level across the full data ecosystem: from raw data ingestion and ETL development to delivering business-ready data marts.</p>
                             <ul class="fa-ul mb-0">
                                 <li>
                                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                                    ETL Tools: Actively designed, developed, and maintained complex ETL pipelines using IBM DataStage, SQL Server Integration Services (SSIS), Oracle Warehouse Builder (OWB) and Kettle. This involved integrating data from disparate sources, ensuring data quality, and optimizing data flow for performance.
+                                    ETL Tools: Actively designed, developed, and maintained complex ETL pipelines using IBM DataStage, SQL Server Integration Services (SSIS), Oracle Warehouse Builder (OWB), and Kettle, integrating disparate sources and optimizing data flow for performance.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                                    SQL Databases: Proficiently managed and queried data across various relational database systems including Oracle, SQL Server, MySQL, and Sybase, demonstrating strong SQL scripting and optimization skills.
+                                    SQL Databases: Proficiently managed and queried data across Oracle, SQL Server, MySQL, and Sybase, with strong SQL scripting and optimization skills.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                                    External Sources: Successfully integrated data from a wide array of external sources, including Excel spreadsheets, various flat files, and other proprietary systems, into the data warehouse.
+                                    External Sources: Integrated data from a wide array of external sources (Excel, flat files, proprietary systems) into the data warehouse.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                                    Cognos (8.4–10): Developed and delivered impactful reports, dashboards, and analytical solutions using the full suite of Cognos tools, including Framework Manager (for data modeling and package creation), Query Studio, Analysis Studio, and ReportNet.
+                                    Cognos (8.4–10): Built Framework Manager data models and packages guaranteeing consistent metrics and dimensions across all corporate reports.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                                    Tableau: Utilized Tableau for creating interactive and visually compelling dashboards, enabling end-users to explore data and derive insights independently.
+                                    Data warehousing: Supported the full lifecycle of data warehouse development, from staging design to conformed dimensions and fact tables.
                                 </li>
                             </ul>
                         </div>
@@ -186,7 +201,6 @@
                     </div>
                 </div>
             </section>
-            <hr class="m-0" />
             <!-- Skills-->
             <section class="resume-section" id="skills">
                 <div class="resume-section-content">
@@ -195,52 +209,74 @@
                     <!-- 1. FILTER BUTTONS (Using CSS selectors for data-filter)-->
                     <div class="d-flex flex-wrap justify-content-center mb-3" id="filters">
                         <button class="btn btn-primary m-1 active" data-filter="*">All</button>
-                        <button class="btn btn-outline-primary m-1" data-filter=".bi-visualization">BI & Visualization</button>
-                        <button class="btn btn-outline-primary m-1" data-filter=".etl">ETL Tools</button>
+                        <button class="btn btn-outline-primary m-1" data-filter=".data-engineering">Data Engineering</button>
+                        <button class="btn btn-outline-primary m-1" data-filter=".etl">ETL & Orchestration</button>
+                        <button class="btn btn-outline-primary m-1" data-filter=".cloud-big-data">Cloud Platforms</button>
                         <button class="btn btn-outline-primary m-1" data-filter=".databases">Databases</button>
-                        <button class="btn btn-outline-primary m-1" data-filter=".cloud-big-data">Cloud & Big Data</button>
                         <button class="btn btn-outline-primary m-1" data-filter=".languages">Programming</button>
+                        <button class="btn btn-outline-primary m-1" data-filter=".bi-visualization">BI (Supporting)</button>
                     </div>
                     <!-- 2. SKILLS ICON CONTAINER (with .grid class for Isotope)-->
                     <div class="grid" id="skills-grid">
-                        <!-- -- BI & Visualization ---->
-                        <div class="grid-item bi-visualization text-center">
-                            <i class="fas fa-chart-bar fa-2x"></i>
-                            <p class="mt-1">Power BI</p>
+                        <!-- -- Data Engineering concepts ---->
+                        <div class="grid-item data-engineering text-center">
+                            <i class="fas fa-diagram-project fa-2x"></i>
+                            <p class="mt-1">ETL/ELT Design</p>
                         </div>
-                        <div class="grid-item bi-visualization text-center">
-                            <i class="fas fa-chart-pie fa-2x"></i>
-                            <p class="mt-1">Tableau</p>
+                        <div class="grid-item data-engineering text-center">
+                            <i class="fas fa-sitemap fa-2x"></i>
+                            <p class="mt-1">Data Modeling</p>
                         </div>
-                        <div class="grid-item bi-visualization text-center">
-                            <i class="fas fa-cube fa-2x"></i>
-                            <p class="mt-1">Cube.js</p>
+                        <div class="grid-item data-engineering text-center">
+                            <i class="fas fa-water fa-2x"></i>
+                            <p class="mt-1">Data Lakehouse</p>
                         </div>
-                        <div class="grid-item bi-visualization text-center">
-                            <i class="fas fa-chart-simple fa-2x"></i>
-                            <p class="mt-1">Cogno</p>
+                        <div class="grid-item data-engineering text-center">
+                            <i class="fas fa-shield-halved fa-2x"></i>
+                            <p class="mt-1">Data Quality</p>
                         </div>
-                        <!-- -- ETL Tools ---->
+                        <!-- -- ETL & Orchestration ---->
                         <div class="grid-item etl text-center">
                             <i class="fas fa-cogs fa-2x"></i>
-                            <p class="mt-1">DataStage</p>
+                            <p class="mt-1">dbt</p>
                         </div>
                         <div class="grid-item etl text-center">
                             <i class="fas fa-project-diagram fa-2x"></i>
                             <p class="mt-1">Airflow</p>
                         </div>
                         <div class="grid-item etl text-center">
+                            <i class="fas fa-cogs fa-2x"></i>
+                            <p class="mt-1">DataStage</p>
+                        </div>
+                        <div class="grid-item etl text-center">
                             <i class="fas fa-project-diagram fa-2x"></i>
                             <p class="mt-1">SSIS</p>
+                        </div>
+                        <div class="grid-item etl text-center">
+                            <i class="fas fa-cogs fa-2x"></i>
+                            <p class="mt-1">Kettle</p>
+                        </div>
+                        <div class="grid-item etl text-center">
+                            <i class="fas fa-cogs fa-2x"></i>
+                            <p class="mt-1">OWB</p>
+                        </div>
+                        <!-- -- Cloud Platforms ---->
+                        <div class="grid-item cloud-big-data text-center">
+                            <i class="fab fa-aws fa-2x"></i>
+                            <p class="mt-1">AWS (S3, Redshift, ECS)</p>
+                        </div>
+                        <div class="grid-item cloud-big-data text-center">
+                            <i class="fab fa-google fa-2x"></i>
+                            <p class="mt-1">GCP (BigQuery, Dataflow)</p>
+                        </div>
+                        <div class="grid-item cloud-big-data text-center">
+                            <i class="fas fa-snowflake fa-2x"></i>
+                            <p class="mt-1">Snowflake</p>
                         </div>
                         <!-- -- Databases ---->
                         <div class="grid-item databases text-center">
                             <i class="fas fa-server fa-2x"></i>
                             <p class="mt-1">PostgreSQL</p>
-                        </div>
-                        <div class="grid-item databases text-center">
-                            <i class="fas fa-database fa-2x"></i>
-                            <p class="mt-1">MySQL</p>
                         </div>
                         <div class="grid-item databases text-center">
                             <i class="fab fa-aws fa-2x"></i>
@@ -251,79 +287,151 @@
                             <p class="mt-1">Oracle</p>
                         </div>
                         <div class="grid-item databases text-center">
-                            <i class="fas fa-leaf fa-2x"></i>
-                            <p class="mt-1">MongoDB</p>
+                            <i class="fas fa-database fa-2x"></i>
+                            <p class="mt-1">SQL Server</p>
                         </div>
                         <div class="grid-item databases text-center">
                             <i class="fas fa-database fa-2x"></i>
-                            <p class="mt-1">DB</p>
+                            <p class="mt-1">MySQL</p>
                         </div>
-                        <!-- -- Cloud & Big Data ---->
-                        <div class="grid-item cloud-big-data text-center">
-                            <i class="fab fa-aws fa-2x"></i>
-                            <p class="mt-1">AWS</p>
+                        <div class="grid-item databases text-center">
+                            <i class="fas fa-database fa-2x"></i>
+                            <p class="mt-1">DB2</p>
                         </div>
-                        <div class="grid-item cloud-big-data text-center">
-                            <i class="fab fa-google fa-2x"></i>
-                            <p class="mt-1">GCP</p>
+                        <div class="grid-item databases text-center">
+                            <i class="fas fa-leaf fa-2x"></i>
+                            <p class="mt-1">MongoDB</p>
                         </div>
-                        <div class="grid-item cloud-big-data text-center">
-                            <i class="fab fa-microsoft fa-2x"></i>
-                            <p class="mt-1">Azure</p>
-                        </div>
-                        <div class="grid-item cloud-big-data text-center">
-                            <i class="fas fa-fire fa-2x"></i>
-                            <p class="mt-1">Spark</p>
-                        </div>
-                        <div class="grid-item cloud-big-data text-center">
-                            <i class="fas fa-cogs fa-2x"></i>
-                            <p class="mt-1">dbt</p>
-                        </div>
-                        <!-- -- Languages ---->
+                        <!-- -- Programming ---->
                         <div class="grid-item languages text-center">
                             <i class="fab fa-python fa-2x"></i>
                             <p class="mt-1">Python</p>
                         </div>
                         <div class="grid-item languages text-center">
                             <i class="fas fa-database fa-2x"></i>
-                            <p class="mt-1">SQ</p>
+                            <p class="mt-1">SQL</p>
+                        </div>
+                        <!-- -- BI (Supporting) ---->
+                        <div class="grid-item bi-visualization text-center">
+                            <i class="fas fa-chart-bar fa-2x"></i>
+                            <p class="mt-1">Power BI</p>
+                        </div>
+                        <div class="grid-item bi-visualization text-center">
+                            <i class="fas fa-chart-pie fa-2x"></i>
+                            <p class="mt-1">Tableau</p>
+                        </div>
+                        <div class="grid-item bi-visualization text-center">
+                            <i class="fas fa-chart-simple fa-2x"></i>
+                            <p class="mt-1">Cognos</p>
+                        </div>
+                        <div class="grid-item bi-visualization text-center">
+                            <i class="fas fa-cube fa-2x"></i>
+                            <p class="mt-1">SSAS</p>
+                        </div>
+                        <div class="grid-item bi-visualization text-center">
+                            <i class="fas fa-chart-column fa-2x"></i>
+                            <p class="mt-1">SSRS</p>
                         </div>
                     </div>
                     <div class="subheading mb-3">Workflow</div>
                     <ul class="fa-ul mb-0">
                         <li>
                             <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Business Understanding & Requirements Gathering
+                            Requirements & Source System Analysis
                         </li>
                         <li>
                             <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Data Acquisition & Integration
+                            Data Ingestion & Pipeline Development
                         </li>
                         <li>
                             <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Data Modeling & Transformation
+                            Data Modeling & Transformation (dbt)
                         </li>
                         <li>
                             <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Dashboard & Report Development
+                            Orchestration & Scheduling (Airflow)
                         </li>
                         <li>
                             <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Deployment & User Training
+                            Data Quality & Testing
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            Performance Tuning & Cost Optimization
                         </li>
                         <li>
                             <span class="fa-li"><i class="fas fa-check"></i></span>
                             Monitoring & Continuous Improvement
                         </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Testing & QA
-                        </li>
                     </ul>
                 </div>
             </section>
             <hr class="m-0" />
-            <!-- Awards-->
+            <!-- Education (shared across all profiles)-->
+            <section class="resume-section" id="education">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Education</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Jorge Tadeo Lozano University, Bogotá, Colombia.</h3>
+                            <div class="subheading mb-3">Database Specialist</div>
+                            <div>Database Specialist with academic background in computer science and data management, focused on database design, SQL, and data modeling.</div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">January 2011 - December 2012</span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Universidad Distrital Francisco José de Caldas, Bogotá, Colombia.</h3>
+                            <div class="subheading mb-3">Bachelor of Science in Systems Engineering</div>
+                            <div>Bachelor of Science in Systems Engineering with a focus on software development, databases, and systems analysis.</div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">June 2001 - June 2009</span></div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Interests (shared across all profiles)-->
+            <section class="resume-section" id="interests">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Interests</h2>
+                    <!-- Visual interest chips: icon + label-->
+                    <div class="interest-icons mb-4">
+                        <div class="interest-chip">
+                            <i class="fas fa-gamepad"></i>
+                            <span>Gaming</span>
+                        </div>
+                        <div class="interest-chip">
+                            <i class="fas fa-person-hiking"></i>
+                            <span>Outdoor Sports</span>
+                        </div>
+                        <div class="interest-chip">
+                            <i class="fas fa-plane-departure"></i>
+                            <span>Traveling</span>
+                        </div>
+                        <div class="interest-chip">
+                            <i class="fas fa-book-open"></i>
+                            <span>Reading</span>
+                        </div>
+                        <div class="interest-chip">
+                            <i class="fas fa-people-roof"></i>
+                            <span>Family Time</span>
+                        </div>
+                        <div class="interest-chip">
+                            <i class="fas fa-robot"></i>
+                            <span>AI & Automation</span>
+                        </div>
+                    </div>
+                    <p>When I'm not focused on my professional life, I enjoy a range of hobbies that keep me balanced. I am an avid gamer — a hobby that sharpened my analytical thinking, pattern recognition, and competitive drive — and I enjoy staying active with outdoor sports, which keeps my mind clear and my energy high.</p>
+                    <p>
+                        My curiosity naturally extends into my career: I love exploring the latest trends in
+                        <strong>Generative AI and intelligent automation</strong>
+                        , experimenting with new tools and building small personal projects that keep me on the cutting edge of the data ecosystem. I also enjoy following thought leaders in analytics and data storytelling, always looking for fresh ways to communicate insights.
+                    </p>
+                    <p class="mb-0">Beyond the screen, I have a passion for traveling to experience new places and cultures — each trip broadens my perspective and fuels my creativity — and for reading to keep learning every day. Most importantly, I cherish spending quality time with my daughter and my family, who inspire me to keep growing both personally and professionally.</p>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Awards & Certifications (shared across all profiles)-->
             <section class="resume-section" id="awards">
                 <div class="resume-section-content">
                     <h2 class="mb-5">Awards & Certifications</h2>
@@ -404,39 +512,9 @@
                 </div>
             </section>
         </div>
-    </body>
-    <hr class="m-0" />
-    <!-- Education-->
-    <section class="resume-section" id="education">
-        <div class="resume-section-content">
-            <h2 class="mb-5">Education</h2>
-            <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                <div class="flex-grow-1">
-                    <h3 class="mb-0">Jorge Tadeo Lozano University, Bogotá, Colombia.</h3>
-                    <div class="subheading mb-3">Database Specialist</div>
-                    <div>Database Specialist with academic background in computer science and data management, focused on database design, SQL, and data modeling.</div>
-                </div>
-                <div class="flex-shrink-0"><span class="text-primary">January 2011 - December 2012</span></div>
-            </div>
-            <div class="d-flex flex-column flex-md-row justify-content-between">
-                <div class="flex-grow-1">
-                    <h3 class="mb-0">Universidad Distrital Francisco José de Caldas, Bogotá, Colombia.</h3>
-                    <div class="subheading mb-3">Bachelor of Science in Systems Engineering</div>
-                    <div>Bachelor of Science in Systems Engineering with a focus on software development, databases, and systems analysis.</div>
-                </div>
-                <div class="flex-shrink-0"><span class="text-primary">June 2001 - June 2009</span></div>
-            </div>
-        </div>
+        <!-- Bootstrap core JS-->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
-    </section>
-    <hr class="m-0" />
-    <!-- Interests-->
-    <section class="resume-section" id="interests">
-        <div class="resume-section-content">
-            <h2 class="mb-5">Interests</h2>
-            <p>When I'm not focused on my professional life, I enjoy a range of hobbies that keep me balanced. I am an avid gamer and enjoy staying active with outdoor sports.</p>
-            <p class="mb-0">I also have a passion for traveling to experience new places and reading to broaden my perspectives. Most importantly, I cherish spending quality time with my daughter and my family.</p>
-        </div>
-    </section>
+    </body>
 </html>
